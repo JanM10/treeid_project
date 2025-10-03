@@ -1,0 +1,7 @@
+ultralytics
+torch       # reinicia pip para elegir la build recomendada para tu sistema (CPU/GPU)
+opencv-python
+pillow
+scikit-learn
+kaggle
+gdown
